@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-ink-900 text-paper-100 font-body antialiased;
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(94, 234, 212, 0.06), transparent 40%),
+      radial-gradient(circle at 85% 10%, rgba(245, 215, 66, 0.05), transparent 35%);
+  }
+
+  ::selection {
+    background-color: rgba(245, 215, 66, 0.35);
+    color: #16171b;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-ink-700 bg-ink-850 shadow-[0_1px_0_rgba(255,255,255,0.03)_inset];
+  }
+
+  .highlighter-chip {
+    @apply inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-mono tracking-tight;
+  }
+
+  .field-label {
+    @apply text-xs font-medium uppercase tracking-[0.14em] text-paper-500;
+  }
+}
